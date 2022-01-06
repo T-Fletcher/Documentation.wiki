@@ -1,6 +1,3 @@
-Creating View filters using Webforms
-=======================================
-
 **This guide covers how Webforms are used to control the markup of Views filters on the Defence website, and how to create a new filter form.**
 
 Several pages on the Defence website use Views to expose content in insertable Blocks that feature exposed filters, e.g. [Base listing](https://www.defence.gov.au/about/base-locations "https://www.defence.gov.au/about/base-locations") and the [FOI Disclosure log](https://www.defence.gov.au/about/accessing-our-information/freedom-information/disclosure-log "https://www.defence.gov.au/about/accessing-our-information/freedom-information/disclosure-log").
