@@ -1,8 +1,8 @@
 **Originally authored by Yi Jiang, 2022**
 
-## Config in Lagoon
+# Config in Lagoon
 
-### Manual instruction.
+## Instruction
 
  1. Enable DOCKERHOST in `.env`.
 
@@ -23,7 +23,7 @@ Equivalent custom command (Optional, instead of the manual instruction above, th
 
 `ahoy my debug`
 
-## Configure Visual Studio Code.
+## Configure Visual Studio Code
 
 1. Install the [PHP Debug extension](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug) by Felix Becker.
 2. [Follow the instructions](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug#vs-code-configuration) to create a basic `launch.json` for PHP.
