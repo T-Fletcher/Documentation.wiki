@@ -1,3 +1,5 @@
+**NOTE:** Form fields use templates with different levels of hierarchy. A class added with this method may render at different levels per element. Be sure to check the HTML output!
+
 ```
 function hook_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
     // Check if it's a webform if you want
