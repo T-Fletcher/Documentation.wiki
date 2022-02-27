@@ -12,6 +12,8 @@ function hook_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_stat
 
 From https://www.generacodice.com/en/articolo/2677393/how-can-i-theme-a-form-element-with-hook-preprocess-form-element#alt6250436
 
+## Looping over form elements correctly
+
 Interestingly, using a PHP loop to iterate over the form elements can add the class to the `#attributes` array, but won't render in the HTML. The element must be apparently called in full, i.e .
 
 ```
