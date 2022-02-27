@@ -4,7 +4,7 @@
 function hook_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
     // Check if it's a webform if you want
     if (isset($form['#webform_id'])) {
-        $form['elements']['textfield']['#attributes']['class'][] = 'my-class';
+        $form['elements']['myElementName']['#attributes']['class'][] = 'my-class';
     }
 }
 
