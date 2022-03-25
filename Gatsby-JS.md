@@ -1,5 +1,3 @@
-# Gatsby JS notes
-
 ## GraphQL Queries
 
 * Gatsby's dev server has a GraphQL query browser built in, go to `mysite.com/___graphql`
