@@ -1,7 +1,10 @@
 ## GraphQL Queries
 
-* Gatsby's dev server has a GraphQL query browser built in, go to `mylocalsite.com/___graphql`
-* Query variables are not correct captured when exporting a query. 
+* **Gatsby's dev server has a GraphQL query browser built in**
+
+  Go to `mylocalsite.com/___graphql`
+
+* **Query variables are not correct captured when exporting a query.** 
 
    This is correct:
 
