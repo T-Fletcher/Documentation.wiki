@@ -1,4 +1,4 @@
-## Find if a Paragraph type is being used inside another Paragraph anywhere
+## Find if a Paragraph type is being referenced in another field or Paragraph Type
 
 Search `/config/` for (including indents):
 
