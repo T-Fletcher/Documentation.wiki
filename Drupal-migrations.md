@@ -39,10 +39,10 @@ field_my_date:
 The resulting date format must then be expressed using [PHP date timecode characters](https://www.php.net/manual/en/function.date.php):
 
 ```yml
-    -
-      plugin: format_date
-      from_format: 'j-n-Y'  <---- not 'd/m/Y', leading zeroes requires a different character
-      to_format: 'Y-m-d'
+-
+  plugin: format_date
+  from_format: 'j-n-Y'  <---- not 'd/m/Y', leading zeroes requires a different character
+  to_format: 'Y-m-d'
 ```
 
 Finally, while the migration may successfully import a date that doesn't mean Drupal will take it. Depending on the field you're trying to import into, you may need to include the time as well.
