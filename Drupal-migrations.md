@@ -36,7 +36,8 @@ field_my_date:
       replace: '-'
 ```
 
-The resulting date format must then be expressed using [PHP date timecode characters](https://www.php.net/manual/en/function.date.php):
+The resulting date format must then be expressed using [PHP date timecode characters](https://www.php.net/manual/en/function.date.php).
+In the example below, the code would be chained to the `str_replace` plugin above, hence no `source` key.
 
 ```yml
 -
