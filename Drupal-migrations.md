@@ -8,7 +8,13 @@
 If attempting to migrate a date field and:
 
 1. The date field doesn't appear in the Drupal field; or
-2. The migration shows an error like `Cannot format input field ABC using XYZ format...`
+2. The migration shows an error like:
+
+```txt
+<migration id>:field_my_date:format_date: Format date plugin could 
+not transform '6-9-2022' using the format 'd-n-Y'. 
+Error: The created date does not match the input value
+```
 
 First check your source data formatting, then check how you are trying to interpret it:
 
