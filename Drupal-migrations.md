@@ -1,7 +1,7 @@
 
-## Common Drupal migration issues
+# Common Drupal migration issues
 
-### Can't see what the actual migration result is for a processed field
+## Can't see what the actual migration result is for a processed field
 
 Chain the `log` plugin on the end to see the result in the migration logs (`drush migrate:message <migration-name>`):
 
@@ -13,7 +13,7 @@ Chain the `log` plugin on the end to see the result in the migration logs (`drus
   plugin: log
 ```
 
-### Date fields
+## Date fields
 
 *Learned migrating CSV data into Taxonomy Terms containing multiple additional fields.*
 
