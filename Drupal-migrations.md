@@ -43,7 +43,7 @@ source:
 
 `File "/modules/custom/some_migration_module/source/some-stuff.csv" was not found.`
 
-The solution is to use either a relative or full path (root level) - the migration module can't find absolute paths from the same level apparently. I suspect Drush is run from the host root directory (normally `/app/` or `/html/` or `/www/`).
+The solution is to use either a relative or full path (root level), noting _a root level path may break_ if the server uses a different root folder name to your local setup i.e. `/app/` or `/html/` or `/www/`.
 
 The easiest way to get the full path is navigate to the folder on the server and run `$ pwd`.
 
