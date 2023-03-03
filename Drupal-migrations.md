@@ -43,19 +43,19 @@ source:
 
 `File "/modules/custom/some_migration_module/source/some-stuff.csv" was not found.`
 
-The solution is to use either a relative or full path (root level), noting _a root level path may break_ if the server uses a different root folder name to your local setup i.e. `/app/` or `/html/` or `/www/`.
+The simplest solution is to use a relative path. 
 
-The easiest way to get the full path is navigate to the folder on the server and run `$ pwd`.
+A full path (root level) also works, but may break if the server uses a different root folder name to your local setup i.e. `/app/` or `/html/` or `/www/`.
 
 ```
 WORKS
 path: 'modules/custom/some_migration_module/source/some-stuff.csv'
 
-WORKS
-path: '/app/web/modules/custom/some_migration_module/source/some-stuff.csv'
-
 FAIL
 path: '/modules/custom/some_migration_module/source/some-stuff.csv'
+
+WORKS LOCALLY BUT FAILS REMOTELY
+path: '/app/web/modules/custom/some_migration_module/source/some-stuff.csv'
 ```
 
 ## Can't see what the actual migration result is for a processed field
